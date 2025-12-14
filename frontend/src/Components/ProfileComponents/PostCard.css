@@ -1,0 +1,14 @@
+.post{
+    position: relative;
+    overflow: hidden;
+}
+
+img{
+    display: block;
+    width: 100%;
+    width: 100%;
+}
+
+.post:hover .overlay{
+    opacity: 1;
+}
